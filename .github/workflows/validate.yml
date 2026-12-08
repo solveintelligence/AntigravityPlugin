@@ -1,0 +1,23 @@
+name: Validate plugins
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - name: Install the Antigravity CLI
+        run: |
+          curl -fsSL https://antigravity.google/cli/install.sh -o "$RUNNER_TEMP/install-agy.sh"
+          bash "$RUNNER_TEMP/install-agy.sh" --dir "$RUNNER_TEMP/antigravity-cli"
+      - name: Validate US and EU plugins
+        run: |
+          "$RUNNER_TEMP/antigravity-cli/agy" plugin validate --strict ./solve-us
+          "$RUNNER_TEMP/antigravity-cli/agy" plugin validate --strict ./solve-eu
