@@ -6,9 +6,9 @@
   "description": "Search patent publications and non-patent literature, check patent status, and look up patent law and standards with Solve Intelligence.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "Find patents on solid-state battery separators and cite the publications.",
-    "Find EPO guidance on the problem-solution approach and cite the source.",
-    "Find non-patent literature on aluminium-ion battery electrolytes."
+    "Use Solve to find patents on solid-state battery separators and cite the publications.",
+    "Use Solve to find EPO guidance on the problem-solution approach and cite the source.",
+    "Use Solve to find non-patent literature on aluminium-ion battery electrolytes."
   ],
   "author": {
     "name": "Solve Intelligence",
