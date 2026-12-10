@@ -1,6 +1,6 @@
 # Solve Intelligence for Google Antigravity
 
-Use Solve’s read-only tools in Antigravity to search patents and non-patent literature, check patent status, and look up patent law and standards.
+Use Solve’s read-only tools in Antigravity to search patents and non-patent literature, check patent status, and look up patent law.
 
 Choose the plugin that matches the address you use to sign in to Solve. To install from a local checkout, run the command for your region from the repository root.
 

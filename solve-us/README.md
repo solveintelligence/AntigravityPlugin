@@ -2,7 +2,7 @@
 
 ## Research patents, literature and patent law in Antigravity
 
-Ask Solve to find patent publications, retrieve claims, check legal status, or look up case law and technical standards. Choose this plugin if you sign in to Solve at `copilot.solveintelligence.com`.
+Ask Solve to find patent publications, retrieve claims, check legal status, or look up patent law. Choose this plugin if you sign in to Solve at `copilot.solveintelligence.com`.
 
 ## Before you start
 
