@@ -3,7 +3,7 @@
   "name": "solve-eu",
   "displayName": "Solve Intelligence (EU)",
   "version": "1.0.0",
-  "description": "Search patent publications and non-patent literature, check patent status, and look up patent law and standards with Solve Intelligence.",
+  "description": "Search patent publications and non-patent literature, check patent status, and look up patent law with Solve Intelligence.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Use Solve to find patents on solid-state battery separators and cite the publications.",
